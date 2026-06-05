@@ -1,0 +1,493 @@
+{
+  "research": {
+    "agent": "ResearchAgent",
+    "role": "Senior Market Research Analyst",
+    "elapsed_sec": 0.4,
+    "timestamp": "2026-06-04T10:04:05.207535",
+    "company": "Google",
+    "industry": "Business",
+    "overview": {
+      "name": "Google",
+      "industry": "Business",
+      "founded": 2013,
+      "employees": "81,000+",
+      "hq": "New York, NY",
+      "description": "Google is a leading business company founded in 2013. It has established itself as a key player through innovation and customer focus.",
+      "market_cap": "$651B",
+      "revenue_ttm": "$10B"
+    },
+    "competitors": [
+      {
+        "name": "Competitor D",
+        "market_share": "5%",
+        "threat_level": "Low",
+        "differentiator": "R&D investment"
+      },
+      {
+        "name": "Competitor C",
+        "market_share": "24%",
+        "threat_level": "High",
+        "differentiator": "Brand equity"
+      },
+      {
+        "name": "Competitor B",
+        "market_share": "18%",
+        "threat_level": "Low",
+        "differentiator": "Distribution network"
+      },
+      {
+        "name": "Competitor A",
+        "market_share": "10%",
+        "threat_level": "Low",
+        "differentiator": "Distribution network"
+      }
+    ],
+    "news": [
+      {
+        "headline": "Google Reports Record Q4 Earnings, Beats Analyst Expectations",
+        "source": "Forbes",
+        "date": "2025-09-28",
+        "sentiment": "Positive",
+        "relevance": "93%"
+      },
+      {
+        "headline": "Google Announces Strategic Partnership with Global Tech Leader",
+        "source": "Forbes",
+        "date": "2025-04-25",
+        "sentiment": "Positive",
+        "relevance": "80%"
+      },
+      {
+        "headline": "Google Expands into Emerging Markets with $2B Investment",
+        "source": "Bloomberg",
+        "date": "2025-12-09",
+        "sentiment": "Positive",
+        "relevance": "85%"
+      },
+      {
+        "headline": "Analysts Upgrade Google to 'Strong Buy' Amid Growth Momentum",
+        "source": "Forbes",
+        "date": "2025-03-03",
+        "sentiment": "Positive",
+        "relevance": "75%"
+      },
+      {
+        "headline": "Google Launches AI-Powered Platform to Disrupt the Industry",
+        "source": "WSJ",
+        "date": "2025-10-08",
+        "sentiment": "Positive",
+        "relevance": "87%"
+      }
+    ],
+    "trends": [
+      {
+        "trend": "Digital transformation",
+        "impact": "Disruptive",
+        "timeframe": "3\u20135 yr"
+      },
+      {
+        "trend": "AI integration",
+        "impact": "Disruptive",
+        "timeframe": "6\u201312 mo"
+      },
+      {
+        "trend": "Sustainability focus",
+        "impact": "Disruptive",
+        "timeframe": "1\u20132 yr"
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Strong brand recognition in Business",
+        "Robust R&D pipeline and innovation culture",
+        "Loyal, growing customer base"
+      ],
+      "weaknesses": [
+        "High capital expenditure requirements",
+        "Geographic revenue concentration risk",
+        "Key-person dependency in leadership"
+      ],
+      "opportunities": [
+        "Emerging market geographic expansion",
+        "AI & automation integration across operations",
+        "Regulatory tailwinds favouring Business leaders"
+      ],
+      "threats": [
+        "Intensifying competitive pressure from well-funded rivals",
+        "Macro-economic uncertainty affecting consumer spending",
+        "Talent acquisition and retention challenges"
+      ],
+      "llm_insights": null
+    }
+  },
+  "marketing": {
+    "agent": "MarketingAgent",
+    "role": "Chief Marketing Intelligence Officer",
+    "elapsed_sec": 0.73,
+    "timestamp": "2026-06-04T10:04:05.934959",
+    "sentiment": {
+      "overall_score": 8.7,
+      "positive": "74%",
+      "neutral": "13%",
+      "negative": "10%",
+      "platforms": {
+        "Twitter/X": {
+          "mentions": 62085,
+          "sentiment": "Positive"
+        },
+        "LinkedIn": {
+          "mentions": 23730,
+          "sentiment": "Very Positive"
+        },
+        "Reddit": {
+          "mentions": 18187,
+          "sentiment": "Mixed"
+        },
+        "Instagram": {
+          "mentions": 78444,
+          "sentiment": "Positive"
+        }
+      },
+      "trending_topics": [
+        "Google innovation",
+        "Google sustainability",
+        "Google Q4 results",
+        "Buy Google stock"
+      ]
+    },
+    "digital": {
+      "domain_authority": 85,
+      "monthly_web_traffic": "50M visits",
+      "seo_score": 89,
+      "backlinks": "402K",
+      "page_speed_score": 75,
+      "social_followers": {
+        "Twitter/X": "3072K",
+        "LinkedIn": "639K",
+        "Instagram": "6363K",
+        "YouTube": "165K"
+      }
+    },
+    "personas": [
+      {
+        "name": "Tech-Forward Millennial",
+        "age_range": "28\u201340",
+        "income": "$80K\u2013$150K",
+        "pain_points": [
+          "Efficiency",
+          "Innovation",
+          "Sustainability"
+        ],
+        "preferred_ch": [
+          "LinkedIn",
+          "YouTube",
+          "Podcasts"
+        ],
+        "conversion_ch": "Email \u2192 Demo"
+      },
+      {
+        "name": "Enterprise Decision Maker",
+        "age_range": "40\u201355",
+        "income": "$150K+",
+        "pain_points": [
+          "ROI",
+          "Risk mitigation",
+          "Scalability"
+        ],
+        "preferred_ch": [
+          "LinkedIn",
+          "Industry Events",
+          "WSJ"
+        ],
+        "conversion_ch": "Sales Call \u2192 POC"
+      },
+      {
+        "name": "Gen-Z Early Adopter",
+        "age_range": "18\u201327",
+        "income": "$30K\u2013$70K",
+        "pain_points": [
+          "Authenticity",
+          "Community",
+          "Value"
+        ],
+        "preferred_ch": [
+          "TikTok",
+          "Instagram",
+          "Reddit"
+        ],
+        "conversion_ch": "Social \u2192 App Download"
+      }
+    ],
+    "benchmarks": {
+      "email_open_rate": "27.8% (Industry avg: 21%)",
+      "ctr": "2.8% (Industry avg: 3.2%)",
+      "cac": "$53 (Industry avg: $120)",
+      "ltv_cac_ratio": "3.7x",
+      "ad_spend_efficiency": "Industry-Leading",
+      "top_performing_ch": "LinkedIn Ads"
+    },
+    "strategy": [
+      {
+        "recommendation": "Launch a 'Behind the Innovation' video series on YouTube",
+        "rationale": "High positive sentiment + strong YouTube subscriber base",
+        "expected_impact": "+23% brand awareness in target segment",
+        "priority": "High"
+      },
+      {
+        "recommendation": "Initiate LinkedIn Thought Leadership programme",
+        "rationale": "Enterprise persona heavily active on LinkedIn",
+        "expected_impact": "+18% qualified B2B lead generation",
+        "priority": "High"
+      },
+      {
+        "recommendation": "Deploy AI-personalised email nurture sequences",
+        "rationale": "Above-industry open rates signal receptive audience",
+        "expected_impact": "+30% email-to-demo conversion",
+        "priority": "Medium"
+      },
+      {
+        "recommendation": "Partner with sustainability influencers on Instagram",
+        "rationale": "Sustainability trending strongly in social mentions",
+        "expected_impact": "+15% Gen-Z acquisition",
+        "priority": "Medium"
+      }
+    ]
+  },
+  "finance": {
+    "agent": "FinanceAgent",
+    "role": "Senior Financial Analyst & Investment Strategist",
+    "elapsed_sec": 1.0,
+    "timestamp": "2026-06-04T10:04:06.931881",
+    "financials": {
+      "currency": "USD",
+      "fiscal_year_end": "December",
+      "revenue_series": [
+        {
+          "year": "2021",
+          "revenue_bn": 11.5
+        },
+        {
+          "year": "2022",
+          "revenue_bn": 14.8
+        },
+        {
+          "year": "2023",
+          "revenue_bn": 19.0
+        },
+        {
+          "year": "2024",
+          "revenue_bn": 24.4
+        },
+        {
+          "year": "2025E",
+          "revenue_bn": 31.4
+        }
+      ],
+      "latest_revenue": "$24.4B",
+      "revenue_growth": "28.5% YoY",
+      "gross_profit_bn": 15.8,
+      "ebitda_bn": 7.2,
+      "net_income_bn": 1.4,
+      "free_cash_flow": "$9B",
+      "cash_on_hand": "$48B",
+      "total_debt": "$27B",
+      "shares_out": "751M"
+    },
+    "profitability": {
+      "gross_margin": "68.2%",
+      "ebitda_margin": "21.8%",
+      "net_margin": "19.6%",
+      "roe": "18.8%",
+      "roa": "6.5%",
+      "roic": "29.8%",
+      "current_ratio": 2.64,
+      "debt_to_equity": 0.82,
+      "interest_coverage": 9.5
+    },
+    "comps": [
+      {
+        "company": "Google",
+        "ev_ebitda": 29.0,
+        "pe_ratio": 22.4,
+        "ps_ratio": 11.1,
+        "ev_rev": 8.4
+      },
+      {
+        "company": "Peer A",
+        "ev_ebitda": 32.7,
+        "pe_ratio": 40.9,
+        "ps_ratio": 5.6,
+        "ev_rev": 3.9
+      },
+      {
+        "company": "Peer B",
+        "ev_ebitda": 21.1,
+        "pe_ratio": 36.9,
+        "ps_ratio": 6.0,
+        "ev_rev": 9.0
+      },
+      {
+        "company": "Peer C",
+        "ev_ebitda": 34.7,
+        "pe_ratio": 53.1,
+        "ps_ratio": 10.0,
+        "ev_rev": 9.6
+      },
+      {
+        "company": "Industry Median",
+        "ev_ebitda": 30.5,
+        "pe_ratio": 46.3,
+        "ps_ratio": 8.0,
+        "ev_rev": 6.2
+      }
+    ],
+    "dcf": {
+      "wacc": "9.0%",
+      "terminal_growth": "3.2%",
+      "intrinsic_value": "$124.6B enterprise value",
+      "current_mktcap": "$142.1B",
+      "upside_downside": "-12.3%",
+      "rating": "SELL",
+      "price_target": "$124.6"
+    },
+    "risk": [
+      {
+        "risk": "Market Risk",
+        "probability": "Medium",
+        "impact": "High"
+      },
+      {
+        "risk": "Regulatory Risk",
+        "probability": "Low",
+        "impact": "High"
+      },
+      {
+        "risk": "Operational Risk",
+        "probability": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "risk": "Liquidity Risk",
+        "probability": "Low",
+        "impact": "Low"
+      },
+      {
+        "risk": "Geopolitical Risk",
+        "probability": "Medium",
+        "impact": "High"
+      },
+      {
+        "risk": "Technology Risk",
+        "probability": "High",
+        "impact": "Medium"
+      }
+    ],
+    "thesis": {
+      "rating": "SELL",
+      "summary": "Google presents a compelling sell opportunity underpinned by strong top-line growth of 28.5% YoY, expanding margins, and a robust free cash flow profile. DCF analysis suggests -12.3% upside.",
+      "catalysts": [
+        "New product launches in H2 FY2025",
+        "International expansion into APAC markets",
+        "Margin expansion from operational leverage",
+        "Potential M&A accretion"
+      ],
+      "risks": [
+        "Macro-economic headwinds compressing multiples",
+        "Competitive disruption from well-funded entrants",
+        "Execution risk on international strategy"
+      ]
+    }
+  },
+  "report": {
+    "agent": "ReportAgent",
+    "role": "Executive Business Intelligence Report Specialist",
+    "elapsed_sec": 0.31,
+    "timestamp": "2026-06-04T10:04:07.240783",
+    "company": "Google",
+    "executive_summary": "EXECUTIVE SUMMARY \u2014 GOOGLE\n\nRevenue stands at $10B TTM with a market cap of $651B. Our DCF model indicates -12.3% upside, supporting a SELL recommendation. Brand sentiment scores 8.7/10 with predominantly positive media coverage. Strategic priorities include AI integration, international expansion, and margin optimisation.",
+    "key_insights": [
+      {
+        "category": "Market Position",
+        "insight": "Strong competitive moat with 4 key rivals mapped. Brand sentiment 8.7/10.",
+        "confidence": "High"
+      },
+      {
+        "category": "Financial Health",
+        "insight": "Revenue $10B TTM. Investment rating: SELL. DCF upside: -12.3%.",
+        "confidence": "Medium-High"
+      },
+      {
+        "category": "Growth Catalysts",
+        "insight": "Primary growth drivers: international expansion, AI integration, and 3 identified macro-trends.",
+        "confidence": "High"
+      },
+      {
+        "category": "Marketing Efficiency",
+        "insight": "Top channel: LinkedIn Ads. LTV:CAC ratio 3.7x.",
+        "confidence": "High"
+      }
+    ],
+    "recommendations": [
+      {
+        "rank": 1,
+        "domain": "Marketing",
+        "action": "Launch a 'Behind the Innovation' video series on YouTube",
+        "impact": "+23% brand awareness in target segment",
+        "priority": "High"
+      },
+      {
+        "rank": 2,
+        "domain": "Marketing",
+        "action": "Initiate LinkedIn Thought Leadership programme",
+        "impact": "+18% qualified B2B lead generation",
+        "priority": "High"
+      },
+      {
+        "rank": 5,
+        "domain": "Finance",
+        "action": "New product launches in H2 FY2025",
+        "impact": "Revenue / valuation accretion",
+        "priority": "High"
+      },
+      {
+        "rank": 6,
+        "domain": "Finance",
+        "action": "International expansion into APAC markets",
+        "impact": "Revenue / valuation accretion",
+        "priority": "High"
+      },
+      {
+        "rank": 3,
+        "domain": "Marketing",
+        "action": "Deploy AI-personalised email nurture sequences",
+        "impact": "+30% email-to-demo conversion",
+        "priority": "Medium"
+      },
+      {
+        "rank": 4,
+        "domain": "Marketing",
+        "action": "Partner with sustainability influencers on Instagram",
+        "impact": "+15% Gen-Z acquisition",
+        "priority": "Medium"
+      }
+    ],
+    "html_report": "reports/Google_report.html",
+    "status": "COMPLETE"
+  },
+  "pipeline": {
+    "status": "SUCCESS",
+    "total_elapsed": 2.43,
+    "agents_run": [
+      "research",
+      "marketing",
+      "finance",
+      "report"
+    ],
+    "timestamp": "2026-06-04T10:04:07.240783",
+    "config": {
+      "company": "Google",
+      "industry": "Business",
+      "run_id": "20260604_100404"
+    }
+  }
+}

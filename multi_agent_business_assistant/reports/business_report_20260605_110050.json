@@ -1,0 +1,493 @@
+{
+  "research": {
+    "agent": "ResearchAgent",
+    "role": "Senior Market Research Analyst",
+    "elapsed_sec": 0.39,
+    "timestamp": "2026-06-05T11:00:50.901022",
+    "company": "Royal enfield",
+    "industry": "Market",
+    "overview": {
+      "name": "Royal enfield",
+      "industry": "Market",
+      "founded": 2005,
+      "employees": "31,000+",
+      "hq": "Austin, TX",
+      "description": "Royal enfield is a leading market company founded in 2005. It has established itself as a key player through innovation and customer focus.",
+      "market_cap": "$86B",
+      "revenue_ttm": "$78B"
+    },
+    "competitors": [
+      {
+        "name": "Competitor C",
+        "market_share": "16%",
+        "threat_level": "Low",
+        "differentiator": "Brand equity"
+      },
+      {
+        "name": "Competitor D",
+        "market_share": "7%",
+        "threat_level": "Medium",
+        "differentiator": "Distribution network"
+      },
+      {
+        "name": "Competitor B",
+        "market_share": "23%",
+        "threat_level": "Medium",
+        "differentiator": "R&D investment"
+      },
+      {
+        "name": "Competitor A",
+        "market_share": "24%",
+        "threat_level": "Medium",
+        "differentiator": "Distribution network"
+      }
+    ],
+    "news": [
+      {
+        "headline": "Royal enfield Reports Record Q4 Earnings, Beats Analyst Expectations",
+        "source": "WSJ",
+        "date": "2025-02-19",
+        "sentiment": "Positive",
+        "relevance": "83%"
+      },
+      {
+        "headline": "Royal enfield Announces Strategic Partnership with Global Tech Leader",
+        "source": "WSJ",
+        "date": "2025-12-17",
+        "sentiment": "Positive",
+        "relevance": "84%"
+      },
+      {
+        "headline": "Royal enfield Expands into Emerging Markets with $2B Investment",
+        "source": "TechCrunch",
+        "date": "2025-03-05",
+        "sentiment": "Positive",
+        "relevance": "95%"
+      },
+      {
+        "headline": "Analysts Upgrade Royal enfield to 'Strong Buy' Amid Growth Momentum",
+        "source": "Forbes",
+        "date": "2025-05-15",
+        "sentiment": "Positive",
+        "relevance": "86%"
+      },
+      {
+        "headline": "Royal enfield Launches AI-Powered Platform to Disrupt the Industry",
+        "source": "TechCrunch",
+        "date": "2025-01-23",
+        "sentiment": "Positive",
+        "relevance": "77%"
+      }
+    ],
+    "trends": [
+      {
+        "trend": "Digital transformation",
+        "impact": "Medium",
+        "timeframe": "3\u20135 yr"
+      },
+      {
+        "trend": "AI integration",
+        "impact": "High",
+        "timeframe": "6\u201312 mo"
+      },
+      {
+        "trend": "Sustainability focus",
+        "impact": "Medium",
+        "timeframe": "3\u20135 yr"
+      }
+    ],
+    "swot": {
+      "strengths": [
+        "Strong brand recognition in Market",
+        "Robust R&D pipeline and innovation culture",
+        "Loyal, growing customer base"
+      ],
+      "weaknesses": [
+        "High capital expenditure requirements",
+        "Geographic revenue concentration risk",
+        "Key-person dependency in leadership"
+      ],
+      "opportunities": [
+        "Emerging market geographic expansion",
+        "AI & automation integration across operations",
+        "Regulatory tailwinds favouring Market leaders"
+      ],
+      "threats": [
+        "Intensifying competitive pressure from well-funded rivals",
+        "Macro-economic uncertainty affecting consumer spending",
+        "Talent acquisition and retention challenges"
+      ],
+      "llm_insights": null
+    }
+  },
+  "marketing": {
+    "agent": "MarketingAgent",
+    "role": "Chief Marketing Intelligence Officer",
+    "elapsed_sec": 0.72,
+    "timestamp": "2026-06-05T11:00:51.623726",
+    "sentiment": {
+      "overall_score": 7.7,
+      "positive": "58%",
+      "neutral": "13%",
+      "negative": "8%",
+      "platforms": {
+        "Twitter/X": {
+          "mentions": 32396,
+          "sentiment": "Positive"
+        },
+        "LinkedIn": {
+          "mentions": 42115,
+          "sentiment": "Very Positive"
+        },
+        "Reddit": {
+          "mentions": 8688,
+          "sentiment": "Mixed"
+        },
+        "Instagram": {
+          "mentions": 23976,
+          "sentiment": "Positive"
+        }
+      },
+      "trending_topics": [
+        "Royal enfield innovation",
+        "Royal enfield sustainability",
+        "Royal enfield Q4 results",
+        "Buy Royal enfield stock"
+      ]
+    },
+    "digital": {
+      "domain_authority": 81,
+      "monthly_web_traffic": "18M visits",
+      "seo_score": 91,
+      "backlinks": "499K",
+      "page_speed_score": 86,
+      "social_followers": {
+        "Twitter/X": "2479K",
+        "LinkedIn": "1077K",
+        "Instagram": "1907K",
+        "YouTube": "233K"
+      }
+    },
+    "personas": [
+      {
+        "name": "Tech-Forward Millennial",
+        "age_range": "28\u201340",
+        "income": "$80K\u2013$150K",
+        "pain_points": [
+          "Efficiency",
+          "Innovation",
+          "Sustainability"
+        ],
+        "preferred_ch": [
+          "LinkedIn",
+          "YouTube",
+          "Podcasts"
+        ],
+        "conversion_ch": "Email \u2192 Demo"
+      },
+      {
+        "name": "Enterprise Decision Maker",
+        "age_range": "40\u201355",
+        "income": "$150K+",
+        "pain_points": [
+          "ROI",
+          "Risk mitigation",
+          "Scalability"
+        ],
+        "preferred_ch": [
+          "LinkedIn",
+          "Industry Events",
+          "WSJ"
+        ],
+        "conversion_ch": "Sales Call \u2192 POC"
+      },
+      {
+        "name": "Gen-Z Early Adopter",
+        "age_range": "18\u201327",
+        "income": "$30K\u2013$70K",
+        "pain_points": [
+          "Authenticity",
+          "Community",
+          "Value"
+        ],
+        "preferred_ch": [
+          "TikTok",
+          "Instagram",
+          "Reddit"
+        ],
+        "conversion_ch": "Social \u2192 App Download"
+      }
+    ],
+    "benchmarks": {
+      "email_open_rate": "24.9% (Industry avg: 21%)",
+      "ctr": "2.6% (Industry avg: 3.2%)",
+      "cac": "$167 (Industry avg: $120)",
+      "ltv_cac_ratio": "4.9x",
+      "ad_spend_efficiency": "Industry-Leading",
+      "top_performing_ch": "Google Search"
+    },
+    "strategy": [
+      {
+        "recommendation": "Launch a 'Behind the Innovation' video series on YouTube",
+        "rationale": "High positive sentiment + strong YouTube subscriber base",
+        "expected_impact": "+23% brand awareness in target segment",
+        "priority": "High"
+      },
+      {
+        "recommendation": "Initiate LinkedIn Thought Leadership programme",
+        "rationale": "Enterprise persona heavily active on LinkedIn",
+        "expected_impact": "+18% qualified B2B lead generation",
+        "priority": "High"
+      },
+      {
+        "recommendation": "Deploy AI-personalised email nurture sequences",
+        "rationale": "Above-industry open rates signal receptive audience",
+        "expected_impact": "+30% email-to-demo conversion",
+        "priority": "Medium"
+      },
+      {
+        "recommendation": "Partner with sustainability influencers on Instagram",
+        "rationale": "Sustainability trending strongly in social mentions",
+        "expected_impact": "+15% Gen-Z acquisition",
+        "priority": "Medium"
+      }
+    ]
+  },
+  "finance": {
+    "agent": "FinanceAgent",
+    "role": "Senior Financial Analyst & Investment Strategist",
+    "elapsed_sec": 0.99,
+    "timestamp": "2026-06-05T11:00:52.617321",
+    "financials": {
+      "currency": "USD",
+      "fiscal_year_end": "December",
+      "revenue_series": [
+        {
+          "year": "2021",
+          "revenue_bn": 18.9
+        },
+        {
+          "year": "2022",
+          "revenue_bn": 25.3
+        },
+        {
+          "year": "2023",
+          "revenue_bn": 34.0
+        },
+        {
+          "year": "2024",
+          "revenue_bn": 45.6
+        },
+        {
+          "year": "2025E",
+          "revenue_bn": 61.2
+        }
+      ],
+      "latest_revenue": "$45.6B",
+      "revenue_growth": "34.2% YoY",
+      "gross_profit_bn": 21.9,
+      "ebitda_bn": 12.9,
+      "net_income_bn": 5.7,
+      "free_cash_flow": "$20B",
+      "cash_on_hand": "$9B",
+      "total_debt": "$14B",
+      "shares_out": "987M"
+    },
+    "profitability": {
+      "gross_margin": "36.6%",
+      "ebitda_margin": "24.4%",
+      "net_margin": "8.7%",
+      "roe": "39.4%",
+      "roa": "8.1%",
+      "roic": "28.7%",
+      "current_ratio": 2.58,
+      "debt_to_equity": 1.4,
+      "interest_coverage": 12.3
+    },
+    "comps": [
+      {
+        "company": "Royal enfield",
+        "ev_ebitda": 18.0,
+        "pe_ratio": 44.6,
+        "ps_ratio": 11.7,
+        "ev_rev": 7.6
+      },
+      {
+        "company": "Peer A",
+        "ev_ebitda": 13.6,
+        "pe_ratio": 43.1,
+        "ps_ratio": 3.0,
+        "ev_rev": 9.8
+      },
+      {
+        "company": "Peer B",
+        "ev_ebitda": 14.8,
+        "pe_ratio": 45.6,
+        "ps_ratio": 10.7,
+        "ev_rev": 6.7
+      },
+      {
+        "company": "Peer C",
+        "ev_ebitda": 27.0,
+        "pe_ratio": 30.5,
+        "ps_ratio": 6.6,
+        "ev_rev": 6.4
+      },
+      {
+        "company": "Industry Median",
+        "ev_ebitda": 19.2,
+        "pe_ratio": 19.1,
+        "ps_ratio": 3.2,
+        "ev_rev": 4.6
+      }
+    ],
+    "dcf": {
+      "wacc": "11.4%",
+      "terminal_growth": "2.8%",
+      "intrinsic_value": "$263.0B enterprise value",
+      "current_mktcap": "$302.5B",
+      "upside_downside": "-13.1%",
+      "rating": "SELL",
+      "price_target": "$262.88"
+    },
+    "risk": [
+      {
+        "risk": "Market Risk",
+        "probability": "Medium",
+        "impact": "High"
+      },
+      {
+        "risk": "Regulatory Risk",
+        "probability": "Low",
+        "impact": "High"
+      },
+      {
+        "risk": "Operational Risk",
+        "probability": "Medium",
+        "impact": "Medium"
+      },
+      {
+        "risk": "Liquidity Risk",
+        "probability": "Low",
+        "impact": "Low"
+      },
+      {
+        "risk": "Geopolitical Risk",
+        "probability": "Medium",
+        "impact": "High"
+      },
+      {
+        "risk": "Technology Risk",
+        "probability": "High",
+        "impact": "Medium"
+      }
+    ],
+    "thesis": {
+      "rating": "SELL",
+      "summary": "Royal enfield presents a compelling sell opportunity underpinned by strong top-line growth of 34.2% YoY, expanding margins, and a robust free cash flow profile. DCF analysis suggests -13.1% upside.",
+      "catalysts": [
+        "New product launches in H2 FY2025",
+        "International expansion into APAC markets",
+        "Margin expansion from operational leverage",
+        "Potential M&A accretion"
+      ],
+      "risks": [
+        "Macro-economic headwinds compressing multiples",
+        "Competitive disruption from well-funded entrants",
+        "Execution risk on international strategy"
+      ]
+    }
+  },
+  "report": {
+    "agent": "ReportAgent",
+    "role": "Executive Business Intelligence Report Specialist",
+    "elapsed_sec": 0.3,
+    "timestamp": "2026-06-05T11:00:52.922957",
+    "company": "Royal enfield",
+    "executive_summary": "EXECUTIVE SUMMARY \u2014 ROYAL ENFIELD\n\nRevenue stands at $78B TTM with a market cap of $86B. Our DCF model indicates -13.1% upside, supporting a SELL recommendation. Brand sentiment scores 7.7/10 with predominantly positive media coverage. Strategic priorities include AI integration, international expansion, and margin optimisation.",
+    "key_insights": [
+      {
+        "category": "Market Position",
+        "insight": "Strong competitive moat with 4 key rivals mapped. Brand sentiment 7.7/10.",
+        "confidence": "High"
+      },
+      {
+        "category": "Financial Health",
+        "insight": "Revenue $78B TTM. Investment rating: SELL. DCF upside: -13.1%.",
+        "confidence": "Medium-High"
+      },
+      {
+        "category": "Growth Catalysts",
+        "insight": "Primary growth drivers: international expansion, AI integration, and 3 identified macro-trends.",
+        "confidence": "High"
+      },
+      {
+        "category": "Marketing Efficiency",
+        "insight": "Top channel: Google Search. LTV:CAC ratio 4.9x.",
+        "confidence": "High"
+      }
+    ],
+    "recommendations": [
+      {
+        "rank": 1,
+        "domain": "Marketing",
+        "action": "Launch a 'Behind the Innovation' video series on YouTube",
+        "impact": "+23% brand awareness in target segment",
+        "priority": "High"
+      },
+      {
+        "rank": 2,
+        "domain": "Marketing",
+        "action": "Initiate LinkedIn Thought Leadership programme",
+        "impact": "+18% qualified B2B lead generation",
+        "priority": "High"
+      },
+      {
+        "rank": 5,
+        "domain": "Finance",
+        "action": "New product launches in H2 FY2025",
+        "impact": "Revenue / valuation accretion",
+        "priority": "High"
+      },
+      {
+        "rank": 6,
+        "domain": "Finance",
+        "action": "International expansion into APAC markets",
+        "impact": "Revenue / valuation accretion",
+        "priority": "High"
+      },
+      {
+        "rank": 3,
+        "domain": "Marketing",
+        "action": "Deploy AI-personalised email nurture sequences",
+        "impact": "+30% email-to-demo conversion",
+        "priority": "Medium"
+      },
+      {
+        "rank": 4,
+        "domain": "Marketing",
+        "action": "Partner with sustainability influencers on Instagram",
+        "impact": "+15% Gen-Z acquisition",
+        "priority": "Medium"
+      }
+    ],
+    "html_report": "reports/Royal_enfield_report.html",
+    "status": "COMPLETE"
+  },
+  "pipeline": {
+    "status": "SUCCESS",
+    "total_elapsed": 2.42,
+    "agents_run": [
+      "research",
+      "marketing",
+      "finance",
+      "report"
+    ],
+    "timestamp": "2026-06-05T11:00:52.922957",
+    "config": {
+      "company": "Royal enfield",
+      "industry": "Market",
+      "run_id": "20260605_110050"
+    }
+  }
+}

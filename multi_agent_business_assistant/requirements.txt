@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────
+#  ARIA — Multi-Agent Business Assistant
+#  Requirements  (Python 3.10+)
+# ─────────────────────────────────────────────
+
+# Groq is 100% FREE — sign up at https://console.groq.com
+
+# Groq SDK (free LLM — llama3-70b, mixtral, gemma2)
+groq>=0.9.0
+
+# LangChain (optional — for future tool/chain extensions)
+langchain>=0.2.0
+langchain-groq>=0.1.0          # LangChain × Groq integration
+
+# Data & Analysis
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Utilities
+python-dotenv>=1.0.0           # Load .env file automatically
+rich>=13.7.0                   # Enhanced terminal output
+pydantic>=2.0.0
+
+# Testing
+pytest>=8.0.0
