@@ -125,10 +125,6 @@ Running on "Tesla / Automotive" produces:
 ## 👤 Author
 
 **Your Name**
-- 🔗 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [github.com/yourprofile](https://github.com/yourprofile)
-- 📧 Email: your@email.com
+- 🔗 LinkedIn: [linkedin.com/in/nanjundi-k](https://linkedin.com/in/nanjundi-k)
+- 📧 Email: nanjundi9731@gmail.com
 
----
-
-*Built to demonstrate production-grade agentic AI engineering.*
